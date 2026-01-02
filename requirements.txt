@@ -1,0 +1,6 @@
+langchain==0.0.353
+langchain-community==0.0.20
+faiss-cpu
+sentence-transformers
+transformers
+pypdf
